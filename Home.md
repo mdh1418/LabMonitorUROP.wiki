@@ -1,3 +1,3 @@
 Welcome to the LabMonitor wiki!
 
-[[Images/ESP_Barebones.png]]
+[[https://github.com/mdh1418/LabMonitor/blob/master/LabMonitor/Images/ESP_Barebones.png]]
